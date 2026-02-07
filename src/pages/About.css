@@ -1,0 +1,315 @@
+/* About Page Styles */
+
+.about-page {
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.about-hero {
+  padding: 4rem 0;
+}
+
+.hero-image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-image-wrapper img {
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.hero-image-wrapper:hover img {
+  transform: scale(1.05);
+}
+
+/* Visionary Section */
+.visionary-section {
+  padding: 5rem 0;
+}
+
+.founder-card {
+  border-radius: 20px;
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.founder-card:hover {
+  transform: translateY(-5px);
+}
+
+.founder-image-wrapper {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid #f8f9fa;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.founder-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.founder-quote {
+  color: #555;
+  border-left: 4px solid #ffc107;
+  padding-left: 1.5rem;
+}
+
+.founder-stats .stat-item h3 {
+  font-size: 2rem;
+}
+
+/* Journey Section */
+.journey-section {
+  padding: 5rem 0;
+}
+
+.journey-card {
+  border-radius: 15px;
+  background-color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.journey-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-circle i {
+  font-size: 2rem;
+}
+
+.journey-card h4 {
+  color: #333;
+  font-size: 1.25rem;
+}
+
+/* Features Section */
+.features-section {
+  padding: 4rem 0;
+}
+
+.feature-icon-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-icon-circle i {
+  font-size: 2.5rem;
+}
+
+.feature-item h5 {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.feature-item p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Countdown Banner */
+.countdown-banner {
+  background: linear-gradient(135deg, #8B1E3F 0%, #3C0919 100%);
+  padding: 5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.countdown-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 10 L60 30 L80 35 L65 50 L68 70 L50 60 L32 70 L35 50 L20 35 L40 30 Z" fill="rgba(255,255,255,0.05)"/></svg>');
+  background-size: 200px;
+  opacity: 0.3;
+}
+
+.countdown-banner .container {
+  position: relative;
+  z-index: 2;
+}
+
+.countdown-box {
+  background-color: rgba(212, 175, 55, 0.9);
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  min-width: 120px;
+}
+
+.countdown-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.countdown-label {
+  font-size: 0.9rem;
+  color: #333;
+  margin-top: 0.3rem;
+}
+
+.countdown-divider {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #fff;
+  display: flex;
+  align-items: center;
+}
+
+.countdown-banner .btn-warning {
+  background-color: #D4AF37;
+  border-color: #D4AF37;
+  color: #000;
+  transition: all 0.3s ease;
+}
+
+.countdown-banner .btn-warning:hover {
+  background-color: #C9A527;
+  border-color: #C9A527;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+.email-input {
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  border-radius: 8px 0 0 8px;
+}
+
+.email-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.email-input:focus {
+  background-color: rgba(255, 255, 255, 0.25);
+  border-color: #D4AF37;
+  color: #fff;
+  box-shadow: none;
+}
+
+/* Footer */
+.footer {
+  background-color: #000000 !important;
+}
+
+.footer h3 {
+  letter-spacing: 1px;
+}
+
+.footer a {
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #ffc107 !important;
+}
+
+.footer .form-control:focus {
+  background-color: #3a3a3a;
+  border-color: #ffc107;
+  box-shadow: none;
+  color: #fff;
+}
+
+.footer .form-control::placeholder {
+  color: #999;
+}
+
+.footer .btn-warning {
+  background-color: #D4AF37;
+  border-color: #D4AF37;
+  color: #000;
+}
+
+.footer .btn-warning:hover {
+  background-color: #C9A527;
+  border-color: #C9A527;
+}
+
+/* Badges */
+.badge {
+  font-weight: 500;
+  font-size: 0.85rem;
+  letter-spacing: 0.3px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 2rem 0;
+  }
+  
+  .about-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .about-hero .lead {
+    font-size: 1rem;
+  }
+  
+  .hero-image-wrapper {
+    margin-top: 2rem;
+  }
+  
+  .founder-card {
+    padding: 2rem !important;
+  }
+  
+  .founder-image-wrapper {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .founder-stats {
+    margin-top: 2rem;
+  }
+  
+  .stat-item {
+    display: inline-block;
+    margin: 0 1rem;
+  }
+  
+  .countdown-box {
+    min-width: 90px;
+    padding: 1rem 1.5rem;
+  }
+  
+  .countdown-number {
+    font-size: 2rem;
+  }
+  
+  .countdown-banner h2 {
+    font-size: 2rem;
+  }
+  
+  .email-input {
+    width: 200px !important;
+  }
+}
+
+/* Bootstrap Icons */
+@import url('https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css');
